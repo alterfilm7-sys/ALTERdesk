@@ -1,1 +1,2 @@
-- Poprawiony opis stanu aktualizacji w panelu
+- Usunięty log diagnostyczny zdjęć (zdjecia.log)
+- Program sam usuwa stare pozostałości po poprzednich wersjach w swoim folderze danych
