@@ -1,0 +1,45 @@
+name: Wydanie
+
+# Nowe wydanie powstaje samo, gdy zmieni się wydanie/wersja.txt.
+# ALTERdesk na każdym komputerze sprawdza najnowsze wydanie i się aktualizuje.
+on:
+  push:
+    branches: [main]
+    paths: ["wydanie/wersja.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Numer wersji
+        id: v
+        run: |
+          V=$(tr -d ' \r\n' < wydanie/wersja.txt)
+          echo "v=$V" >> "$GITHUB_OUTPUT"
+          if gh release view "v$V" >/dev/null 2>&1; then echo "exists=1" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Sprawdzenie paczki
+        if: steps.v.outputs.exists != '1'
+        run: |
+          cd wydanie
+          unzip -o -q ALTERdesk.zip ALTERdesk.exe
+          echo "$(cut -d' ' -f1 ALTERdesk.sha256)  ALTERdesk.exe" | sha256sum -c -
+          cp ALTERdesk.zip "ALTERdesk-${{ steps.v.outputs.v }}.zip"
+          cp ALTERdesk.sha256 "ALTERdesk-${{ steps.v.outputs.v }}.sha256"
+      - name: Wydanie na GitHubie
+        if: steps.v.outputs.exists != '1'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.v.outputs.v }}
+          target_commitish: ${{ github.sha }}
+          name: ALTERdesk ${{ steps.v.outputs.v }}
+          body_path: wydanie/zmiany.md
+          files: |
+            wydanie/ALTERdesk-${{ steps.v.outputs.v }}.zip
+            wydanie/ALTERdesk-${{ steps.v.outputs.v }}.sha256

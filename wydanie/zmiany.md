@@ -1,0 +1,2 @@
+- Automatyczne aktualizacje z GitHuba (Ustawienia → Aktualizacje)
+- Film ze zdjęć: zaznacz zdjęcia → ALTERdesk → Film ze zdjęć
