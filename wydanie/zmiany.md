@@ -1,1 +1,1 @@
-- Pierwsza automatyczna aktualizacja – od teraz nowe wersje przychodzą same
+- Poprawiony opis stanu aktualizacji w panelu
