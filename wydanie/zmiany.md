@@ -1,2 +1,1 @@
-- Automatyczne aktualizacje z GitHuba (Ustawienia → Aktualizacje)
-- Film ze zdjęć: zaznacz zdjęcia → ALTERdesk → Film ze zdjęć
+- Pierwsza automatyczna aktualizacja – od teraz nowe wersje przychodzą same
