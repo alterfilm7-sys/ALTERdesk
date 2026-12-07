@@ -1,2 +1,2 @@
-- Usunięty log diagnostyczny zdjęć (zdjecia.log)
-- Program sam usuwa stare pozostałości po poprzednich wersjach w swoim folderze danych
+- Przypięte okna mają stałą zieloną poświatę – widać ją też na oknie na cały ekran (cienka linia do środka)
+- Win + prawy przycisk: zmiana rozmiaru jest płynna i precyzyjna, bez opóźnień
