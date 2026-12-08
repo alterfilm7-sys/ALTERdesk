@@ -1,2 +1,1 @@
-- Przypięte okna mają stałą zieloną poświatę – widać ją też na oknie na cały ekran (cienka linia do środka)
-- Win + prawy przycisk: zmiana rozmiaru jest płynna i precyzyjna, bez opóźnień
+- Selekcja: A/S/D/F przenoszą zdjęcie od razu, nawet gdy jeszcze się wczytuje – można wciskać kilka razy z rzędu bez czekania
