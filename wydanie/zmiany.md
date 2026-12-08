@@ -1,3 +1,1 @@
-- Podgląd zdjęć: Delete i Backspace usuwają zdjęcie (do Kosza), Ctrl+Z przywraca
-- Selekcja w folderach „1 TOP”, „2 Wybrane” i „3 Odrzucone” przenosi zdjęcia między nimi, zamiast tworzyć nowe foldery w środku
-- Szybkie przewijanie strzałkami jak dawniej – miniaturki nie spowalniają już głównego zdjęcia
+- Nowy wygląd: motyw liquid glass – przyciemnione szkło na kolorowym tle w całej aplikacji
