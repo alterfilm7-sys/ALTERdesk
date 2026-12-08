@@ -1,1 +1,3 @@
-- Selekcja: A/S/D/F przenoszą zdjęcie od razu, nawet gdy jeszcze się wczytuje – można wciskać kilka razy z rzędu bez czekania
+- Podgląd zdjęć: Delete i Backspace usuwają zdjęcie (do Kosza), Ctrl+Z przywraca
+- Selekcja w folderach „1 TOP”, „2 Wybrane” i „3 Odrzucone” przenosi zdjęcia między nimi, zamiast tworzyć nowe foldery w środku
+- Szybkie przewijanie strzałkami jak dawniej – miniaturki nie spowalniają już głównego zdjęcia
