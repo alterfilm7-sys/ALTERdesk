@@ -1,1 +1,1 @@
-- Nowy wygląd: motyw liquid glass – przyciemnione szkło na kolorowym tle w całej aplikacji
+- Przypinanie: możesz wybrać przyciski do przesuwania i zmiany rozmiaru okien – także boczne przyciski myszy, bez Win
