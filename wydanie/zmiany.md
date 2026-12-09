@@ -1,1 +1,1 @@
-- Przypinanie: możesz wybrać przyciski do przesuwania i zmiany rozmiaru okien – także boczne przyciski myszy, bez Win
+- Edytor zdjęć: nowa zakładka „Popraw” – auto-poprawa jednym kliknięciem, odszumianie AI i powiększanie AI 2× / 4× (na karcie graficznej, offline)
