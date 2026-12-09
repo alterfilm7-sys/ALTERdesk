@@ -1,1 +1,1 @@
-- Pliki o tej samej nazwie: gdy wrzucasz do folderu plik, który już tam jest (np. kolejne images.jpg z Google), nowy zapisuje się jako images_01, images_02… – bez okna „Kopiuj i zamień”. Do wyłączenia w Ustawieniach.
+- Numerowanie plików o tej samej nazwie: pewniejsze wykrywanie okna Windows; gdy coś nie pasuje, powiadomienie mówi dlaczego
