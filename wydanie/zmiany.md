@@ -1,2 +1,1 @@
-- Edytor zdjęć: najpierw wprowadzasz wszystkie zmiany (kadr, poprawa jakości, tło, rozmiar, format) z podglądem na żywo, potem „Zapisz jako kopię” albo „Nadpisz” (oryginał trafia do Kosza)
-- Przed i po: przytrzymaj „Przed” (albo spację) albo „Porównaj” – w każdej zakładce
+- Pliki o tej samej nazwie: gdy wrzucasz do folderu plik, który już tam jest (np. kolejne images.jpg z Google), nowy zapisuje się jako images_01, images_02… – bez okna „Kopiuj i zamień”. Do wyłączenia w Ustawieniach.
