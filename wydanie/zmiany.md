@@ -1,1 +1,2 @@
-- Edytor zdjęć: nowa zakładka „Popraw” – auto-poprawa jednym kliknięciem, odszumianie AI i powiększanie AI 2× / 4× (na karcie graficznej, offline)
+- Edytor zdjęć: najpierw wprowadzasz wszystkie zmiany (kadr, poprawa jakości, tło, rozmiar, format) z podglądem na żywo, potem „Zapisz jako kopię” albo „Nadpisz” (oryginał trafia do Kosza)
+- Przed i po: przytrzymaj „Przed” (albo spację) albo „Porównaj” – w każdej zakładce
