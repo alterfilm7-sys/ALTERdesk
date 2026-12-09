@@ -1,1 +1,2 @@
-- Numerowanie plików: ALTERdesk szuka okna „Kopiuj plik” także po tytule, niezależnie od sygnałów Windowsa
+- Przesuwanie okien: Win + lewy/prawy działa zawsze, a do tego możesz nagrać własny skrót – dowolny przycisk myszy z dowolnymi klawiszami
+- Własny skrót rusza okno dopiero po wyraźnym przesunięciu – kliknięcie „wstecz” z lekkim ruchem ręki dalej cofa stronę
