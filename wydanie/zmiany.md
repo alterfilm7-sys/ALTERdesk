@@ -1,1 +1,1 @@
-- Drobne poprawki
+- Numerowanie plików o tej samej nazwie działa w folderach o polskich nazwach (Pobrane, Pulpit, Dokumenty…)
