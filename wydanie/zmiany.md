@@ -1,2 +1,1 @@
-- Przesuwanie okien: Win + lewy/prawy działa zawsze, a do tego możesz nagrać własny skrót – dowolny przycisk myszy z dowolnymi klawiszami
-- Własny skrót rusza okno dopiero po wyraźnym przesunięciu – kliknięcie „wstecz” z lekkim ruchem ręki dalej cofa stronę
+- Własny skrót przesuwania rusza okno dopiero po chwili przytrzymania – szybkie kliknięcie „wstecz” cofa, nawet gdy kciuk szarpnie całą myszką
