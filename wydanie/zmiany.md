@@ -1,1 +1,1 @@
-- Własny skrót przesuwania rusza okno dopiero po chwili przytrzymania – szybkie kliknięcie „wstecz” cofa, nawet gdy kciuk szarpnie całą myszką
+- Drobne poprawki
