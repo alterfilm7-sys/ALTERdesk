@@ -1,1 +1,1 @@
-- Numerowanie plików o tej samej nazwie: pewniejsze wykrywanie okna Windows; gdy coś nie pasuje, powiadomienie mówi dlaczego
+- Numerowanie plików: ALTERdesk szuka okna „Kopiuj plik” także po tytule, niezależnie od sygnałów Windowsa
