@@ -1,1 +1,1 @@
-- Numerowanie plików o tej samej nazwie działa w folderach o polskich nazwach (Pobrane, Pulpit, Dokumenty…)
+- Numerowanie plików: Eksplorator od razu pokazuje nowe pliki, bez odświeżania
