@@ -1,1 +1,2 @@
-- Numerowanie plików: Eksplorator od razu pokazuje nowe pliki, bez odświeżania
+- Przypinanie: Win+T na panelu programu (np. boczny panel Claude) przypina całe okno programu
+- Zielona poświata znika, gdy przypięte okno jest niewidoczne (zminimalizowany program, przezroczyste okno)
