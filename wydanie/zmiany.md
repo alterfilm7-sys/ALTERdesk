@@ -1,3 +1,1 @@
-- Przytrzymana strzałka w podglądzie zdjęć: zdjęcia przelatują razem z licznikiem (ostre wczytuje się po zatrzymaniu)
-- Spacja na muzyce działa na pliku pod myszką
-- Większy przycisk zamykania odtwarzacza muzyki
+- Koło skrótów: przytrzymaj Win i rusz myszką – dyski, programy (Premiere, After Effects, Photoshop, Lightroom, Blender, OBS, ALTERdesk) i Twoje skróty; kółkiem myszy następna strona
