@@ -1,1 +1,1 @@
-- Naprawa: po otwarciu okna YouTube lub zrzutów główne okno potrafiło przestać reagować na kliknięcia
+- Główne okno otwiera się szersze – mieszczą się wszystkie zakładki
