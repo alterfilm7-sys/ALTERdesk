@@ -1,1 +1,1 @@
-- Instalacja przycisków w przeglądarce: adres strony rozszerzeń trafia do schowka, a folder rozszerzenia otwiera się w Eksploratorze do przeciągnięcia
+- Podgląd filmu z YouTube działa także, gdy YouTube podaje obraz i dźwięk osobno
