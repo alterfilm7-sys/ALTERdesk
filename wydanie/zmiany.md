@@ -1,2 +1,4 @@
-- Przypinanie: Win+T na panelu programu (np. boczny panel Claude) przypina całe okno programu
-- Zielona poświata znika, gdy przypięte okno jest niewidoczne (zminimalizowany program, przezroczyste okno)
+- Pobieranie z YouTube: cały film albo wybrane fragmenty (A/D/S), MP4 zgodne z Premiere, MP3, WAV
+- Przycisk ✂ ALTERdesk pod filmem na YouTube (rozszerzenie przeglądarki – zakładka Internet)
+- Zrzut strony: strona rysowana od nowa w 2–6× wyższej rozdzielczości, widoczna część albo cała
+- Ctrl+V w folderze wkleja obraz ze schowka jako PNG
