@@ -1,1 +1,1 @@
-- Główne okno otwiera się szersze – mieszczą się wszystkie zakładki
+- Naprawa zawieszania: po zamknięciu okna (YouTube, zrzuty, film ze zdjęć…) pozostałe okna ALTERdesk przestawały reagować
