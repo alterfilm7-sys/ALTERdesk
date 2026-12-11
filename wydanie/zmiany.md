@@ -1,4 +1,1 @@
-- Zrzut strony prosto z przeglądarki: ikonka → zaznaczasz obszar (albo widoczny ekran / cała strona) → wybierasz 1–4× → Zapisz lub Kopiuj
-- Okno „Zrzut strony” bez wyboru szerokości
-- Mniej odświeżeń okna podczas pobierania z YouTube
-- Gdy okno przestaje odpowiadać, ALTERdesk zapisuje szczegóły do awaria.log
+- Naprawa: po otwarciu okna YouTube lub zrzutów główne okno potrafiło przestać reagować na kliknięcia
