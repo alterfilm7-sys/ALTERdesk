@@ -1,1 +1,1 @@
-- Koło skrótów: przytrzymaj Win i rusz myszką – dyski, programy (Premiere, After Effects, Photoshop, Lightroom, Blender, OBS, ALTERdesk) i Twoje skróty; kółkiem myszy następna strona
+- Naprawa: po użyciu koła puszczenie Win nie otwiera już menu Start
