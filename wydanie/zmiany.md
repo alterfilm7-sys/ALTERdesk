@@ -1,1 +1,1 @@
-- Naprawa: po użyciu koła puszczenie Win nie otwiera już menu Start
+- Koło skrótów w stylu liquid glass: szkło zagina tło na krawędzi, soczewka w środku powiększa, a pod wybranym kafelkiem tło wybrzusza się jak pod kroplą, która płynnie przechodzi między kafelkami
