@@ -1,1 +1,1 @@
-- Nowe ikony plików otwieranych w ALTERdesk: osobna dla każdego formatu (JPG, PNG, ARW, MP4…), bursztynowe dla filmów odtwarzanych przez FFmpeg
+- Znaczek w rogu miniaturek filmów i zdjęć, „Otwórz w ALTERdesk”, „Selekcja zdjęć” oraz okna odtwarzacza, podglądu i edycji mają teraz ikonki-kafelki zamiast A
