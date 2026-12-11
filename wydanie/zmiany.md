@@ -1,1 +1,4 @@
-- Gdy YouTube nie pozwala odtworzyć filmu na żywo, podgląd robi się z małej kopii 360p (z paskiem postępu); kopia znika po zamknięciu okna
+- Zrzut strony prosto z przeglądarki: ikonka → zaznaczasz obszar (albo widoczny ekran / cała strona) → wybierasz 1–4× → Zapisz lub Kopiuj
+- Okno „Zrzut strony” bez wyboru szerokości
+- Mniej odświeżeń okna podczas pobierania z YouTube
+- Gdy okno przestaje odpowiadać, ALTERdesk zapisuje szczegóły do awaria.log
