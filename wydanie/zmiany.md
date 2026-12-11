@@ -1,1 +1,1 @@
-- Okna otwierane z głównego okna (YouTube, zrzuty, film ze zdjęć…) pojawiają się nad nim, a nie za nim
+- Nowe ikony plików otwieranych w ALTERdesk: osobna dla każdego formatu (JPG, PNG, ARW, MP4…), bursztynowe dla filmów odtwarzanych przez FFmpeg
