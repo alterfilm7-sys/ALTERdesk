@@ -1,1 +1,1 @@
-- Przycisk na YouTube: okrągły, białe nożyczki z cienką zieloną obwódką – jak pozostałe przyciski
+- Gdy YouTube nie pozwala odtworzyć filmu na żywo, podgląd robi się z małej kopii 360p (z paskiem postępu); kopia znika po zamknięciu okna
