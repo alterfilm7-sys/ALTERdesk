@@ -1,1 +1,2 @@
-- Znaczek w rogu miniaturek filmów i zdjęć, „Otwórz w ALTERdesk”, „Selekcja zdjęć” oraz okna odtwarzacza, podglądu i edycji mają teraz ikonki-kafelki zamiast A
+- Odtwarzacz muzyki: mały pasek w lewym górnym rogu, podgląd spacją na środku ekranu, prędkość 0,5–2× bez zmiany wysokości dźwięku
+- Po wyjściu z podglądu zdjęć w folderze zaznacza się zdjęcie, na którym skończyłeś (także po zamknięciu krzyżykiem i przy otwieraniu dwuklikiem)
