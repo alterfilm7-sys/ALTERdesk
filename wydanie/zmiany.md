@@ -1,1 +1,1 @@
-- Naprawa zawieszania: po zamknięciu okna (YouTube, zrzuty, film ze zdjęć…) pozostałe okna ALTERdesk przestawały reagować
+- Okna otwierane z głównego okna (YouTube, zrzuty, film ze zdjęć…) pojawiają się nad nim, a nie za nim
