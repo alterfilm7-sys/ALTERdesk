@@ -1,1 +1,1 @@
-- Podgląd filmu z YouTube działa także, gdy YouTube podaje obraz i dźwięk osobno
+- Przycisk na YouTube: okrągły, białe nożyczki z cienką zieloną obwódką – jak pozostałe przyciski
