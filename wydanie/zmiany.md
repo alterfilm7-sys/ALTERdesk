@@ -1,4 +1,1 @@
-- Pobieranie z YouTube: cały film albo wybrane fragmenty (A/D/S), MP4 zgodne z Premiere, MP3, WAV
-- Przycisk ✂ ALTERdesk pod filmem na YouTube (rozszerzenie przeglądarki – zakładka Internet)
-- Zrzut strony: strona rysowana od nowa w 2–6× wyższej rozdzielczości, widoczna część albo cała
-- Ctrl+V w folderze wkleja obraz ze schowka jako PNG
+- Instalacja przycisków w przeglądarce: adres strony rozszerzeń trafia do schowka, a folder rozszerzenia otwiera się w Eksploratorze do przeciągnięcia
