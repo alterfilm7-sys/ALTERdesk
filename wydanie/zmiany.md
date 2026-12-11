@@ -1,2 +1,3 @@
-- Odtwarzacz muzyki: mały pasek w lewym górnym rogu, podgląd spacją na środku ekranu, prędkość 0,5–2× bez zmiany wysokości dźwięku
-- Po wyjściu z podglądu zdjęć w folderze zaznacza się zdjęcie, na którym skończyłeś (także po zamknięciu krzyżykiem i przy otwieraniu dwuklikiem)
+- Przytrzymana strzałka w podglądzie zdjęć: zdjęcia przelatują razem z licznikiem (ostre wczytuje się po zatrzymaniu)
+- Spacja na muzyce działa na pliku pod myszką
+- Większy przycisk zamykania odtwarzacza muzyki
